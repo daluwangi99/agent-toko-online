@@ -1,5 +1,5 @@
 Rencana Pembangunan Agent
 - Memmbuat Agent Admin
 - Membuat Agent Pemasaran
-- Membuat Agent Riset Pasar
 - Membuat Agent Riset Pemasaran Global
+- Membuat Agent Riset Kompetitor
